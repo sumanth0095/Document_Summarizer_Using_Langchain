@@ -1,0 +1,1699 @@
+2025-07-26 11:22:53,057 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 11:22:53,072 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 11:22:53,072 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 11:22:53,088 - src.utils - INFO - This is a test log message
+2025-07-26 12:17:00,455 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 12:17:00,455 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 12:17:00,455 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 12:17:00,488 - src.utils - ERROR - Error loading document test_files\sample.txt: 'name'
+2025-07-26 12:17:00,489 - src.utils - ERROR - Error loading document test_files\sample.html: 'name'
+2025-07-26 12:17:00,489 - src.utils - ERROR - Error loading document test_files\sample.md: 'name'
+2025-07-26 12:17:00,496 - src.utils - ERROR - Error loading document non_existent_file.pdf: File not found: non_existent_file.pdf
+2025-07-26 12:17:00,502 - src.utils - ERROR - Error loading document test_files\test.xyz: Unsupported file format: .xyz
+2025-07-26 12:31:52,584 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 12:31:52,599 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 12:31:52,602 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 12:31:52,602 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 12:31:52,633 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 12:31:52,872 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 12:36:23,037 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 12:36:23,749 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 12:36:24,902 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 12:36:24,902 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 12:36:26,889 - src.utils - INFO - Splitting text of 3051 characters using smart method
+2025-07-26 12:36:26,889 - src.utils - INFO - Created 59 smart chunks
+2025-07-26 12:36:26,889 - src.utils - INFO - Splitting text of 3051 characters using sentence method
+2025-07-26 12:36:26,889 - src.utils - INFO - Created 16 sentence-based chunks
+2025-07-26 12:36:26,889 - src.utils - INFO - Splitting text of 3051 characters using paragraph method
+2025-07-26 12:36:26,889 - src.utils - INFO - Created 1 paragraph-based chunks
+2025-07-26 12:36:26,889 - src.utils - INFO - Splitting text of 3051 characters using simple method
+2025-07-26 12:36:26,889 - src.utils - INFO - Created 13 simple chunks
+2025-07-26 12:36:26,889 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 12:36:26,939 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 12:36:26,939 - src.utils - INFO - Preparing text for traditional summarization
+2025-07-26 12:36:26,972 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 12:36:26,972 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 12:36:27,013 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 12:36:27,017 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 12:36:27,017 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 12:36:27,020 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 12:36:27,020 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 12:36:27,040 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 12:36:27,432 - src.utils - INFO - Splitting text of 19199 characters using smart method
+2025-07-26 12:36:27,432 - src.utils - INFO - Created 110 smart chunks
+2025-07-26 12:36:27,432 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 16:15:42,103 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:16:09,283 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:16:09,291 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:21:48,691 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:21:56,002 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:21:56,002 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:21:56,820 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 16:21:56,822 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 16:21:56,823 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 16:21:56,887 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:21:56,887 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 16:21:56,890 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 16:21:57,010 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 16:21:57,482 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 16:21:57,618 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 16:21:57,725 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 16:22:00,250 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 16:22:00,250 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 16:22:00,250 - src.utils - INFO - Using CPU for processing
+2025-07-26 16:22:00,250 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 16:22:04,509 - src.utils - ERROR - Failed to load model facebook/bart-large-cnn: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-07-26 16:22:04,509 - src.utils - INFO - Attempting to load fallback model: t5-small
+2025-07-26 16:22:04,509 - src.utils - INFO - Loading fallback model: t5-small
+2025-07-26 16:22:33,779 - src.utils - INFO - Fallback model loaded successfully
+2025-07-26 16:22:33,789 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 16:22:33,789 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 16:22:33,789 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 16:22:33,789 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 16:22:36,675 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 16:22:36,675 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 16:22:36,683 - src.utils - ERROR - Method textrank crashed: src.summarizer.DocumentSummarizer.summarize_with_textrank() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:22:36,683 - src.utils - ERROR - Method lsa crashed: src.summarizer.DocumentSummarizer.summarize_with_lsa() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:22:36,683 - src.utils - INFO - Document summarization completed in 2.89s
+2025-07-26 16:25:40,984 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:25:45,055 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:25:45,066 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:25:45,540 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 16:25:45,554 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 16:25:45,555 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 16:25:45,580 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:25:45,580 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 16:25:45,589 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 16:25:45,663 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 16:25:45,876 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 16:25:45,931 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 16:25:45,943 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 16:25:46,837 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 16:25:46,837 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 16:25:46,837 - src.utils - INFO - Using CPU for processing
+2025-07-26 16:25:46,837 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 16:25:48,444 - src.utils - ERROR - Failed to load model facebook/bart-large-cnn: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-07-26 16:25:48,444 - src.utils - INFO - Attempting to load fallback model: t5-small
+2025-07-26 16:25:48,444 - src.utils - INFO - Loading fallback model: t5-small
+2025-07-26 16:25:50,577 - src.utils - INFO - Fallback model loaded successfully
+2025-07-26 16:25:50,584 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 16:25:50,584 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 16:25:50,584 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 16:25:50,589 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 16:25:51,385 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 16:25:51,385 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 16:25:51,385 - src.utils - ERROR - Method textrank crashed: src.summarizer.DocumentSummarizer.summarize_with_textrank() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:25:51,385 - src.utils - ERROR - Method lsa crashed: src.summarizer.DocumentSummarizer.summarize_with_lsa() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:25:51,385 - src.utils - INFO - Document summarization completed in 0.80s
+2025-07-26 16:28:21,471 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:28:27,012 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:28:27,012 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:28:27,323 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 16:28:27,323 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 16:28:27,323 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 16:28:27,342 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 16:28:27,344 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 16:28:27,344 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 16:28:27,359 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 16:28:27,713 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 16:28:27,757 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 16:28:27,763 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 16:28:28,377 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 16:28:28,377 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 16:28:28,377 - src.utils - INFO - Using CPU for processing
+2025-07-26 16:28:28,377 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 16:28:29,802 - src.utils - ERROR - Failed to load model facebook/bart-large-cnn: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-07-26 16:28:29,802 - src.utils - INFO - Attempting to load fallback model: t5-small
+2025-07-26 16:28:29,802 - src.utils - INFO - Loading fallback model: t5-small
+2025-07-26 16:28:30,980 - src.utils - INFO - Fallback model loaded successfully
+2025-07-26 16:28:30,980 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 16:28:30,980 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 16:28:30,980 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 16:28:30,980 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 16:28:31,496 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 16:28:31,496 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 16:28:31,496 - src.utils - ERROR - Method textrank crashed: src.summarizer.DocumentSummarizer.summarize_with_textrank() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:28:31,496 - src.utils - ERROR - Method lsa crashed: src.summarizer.DocumentSummarizer.summarize_with_lsa() got multiple values for keyword argument 'sentence_count'
+2025-07-26 16:28:31,496 - src.utils - INFO - Document summarization completed in 0.52s
+2025-07-26 17:21:38,932 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:21:50,965 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:21:59,909 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:22:01,395 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:22:01,570 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 17:22:01,570 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 17:22:01,572 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 17:22:01,572 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:22:01,572 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:22:01,580 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:22:05,407 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:22:05,480 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:22:05,493 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:22:06,416 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:22:06,418 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:22:06,418 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 17:22:06,440 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:22:06,446 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:22:06,447 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:22:06,486 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:22:06,507 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:22:06,530 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:22:06,530 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:22:07,430 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:22:07,430 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:22:07,430 - src.utils - INFO - Using CPU for processing
+2025-07-26 17:22:07,430 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 17:22:08,194 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-07-26 17:24:33,870 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 146.44s
+2025-07-26 17:24:33,870 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 17:24:33,870 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 17:24:33,903 - src.utils - ERROR - Error loading document integration_test_files\healthcare_ai.txt: 'name'
+2025-07-26 17:24:33,909 - src.utils - ERROR - Error loading document integration_test_files\healthcare_ai.html: 'name'
+2025-07-26 17:24:33,912 - src.utils - ERROR - Error loading document integration_test_files\healthcare_ai.md: 'name'
+2025-07-26 17:36:09,991 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:36:09,991 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:36:17,925 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:36:19,052 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:36:19,252 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 17:36:19,252 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 17:36:19,252 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 17:36:19,252 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:36:19,252 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:36:19,263 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:36:19,405 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:36:19,428 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:36:19,433 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:36:19,768 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:36:19,768 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:36:19,768 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 17:36:19,790 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:36:19,790 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:36:19,791 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:36:19,797 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:36:19,807 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:36:19,807 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:36:19,807 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:36:20,104 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:36:20,104 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:36:20,104 - src.utils - INFO - Using CPU for processing
+2025-07-26 17:36:20,104 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 17:36:24,765 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 4.66s
+2025-07-26 17:36:24,765 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 17:36:24,765 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 17:36:24,768 - src.utils - ERROR - Error loading document test_files\ai_healthcare.txt: 'DocumentLoader' object has no attribute '_format_file_size'
+2025-07-26 17:36:24,772 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:36:25,182 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:36:25,182 - src.utils - INFO - Starting document summarization with 3 methods
+2025-07-26 17:36:25,182 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:36:25,219 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:36:25,220 - src.utils - INFO - Generating summaries using methods: transformer, textrank, lsa
+2025-07-26 17:36:25,220 - src.utils - ERROR - Method transformer crashed: src.summarizer.DocumentSummarizer.summarize_with_transformer() got multiple values for keyword argument 'max_length'
+2025-07-26 17:36:25,302 - src.utils - INFO - Document summarization completed in 0.12s
+2025-07-26 17:36:25,305 - src.utils - ERROR - Error loading document test_files\ai_healthcare.txt: 'DocumentLoader' object has no attribute '_format_file_size'
+2025-07-26 17:36:25,306 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:36:25,328 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:36:25,329 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 17:36:25,329 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:36:25,352 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:36:25,352 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 17:36:25,391 - src.utils - INFO - Document summarization completed in 0.06s
+2025-07-26 17:53:36,721 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:53:36,722 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:53:44,227 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:53:45,565 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:53:45,754 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 17:53:45,754 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 17:53:45,754 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 17:53:45,754 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:53:45,756 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:53:45,769 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:53:46,147 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:53:46,173 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:53:46,182 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:53:46,517 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:53:46,517 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:53:46,517 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 17:53:46,535 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 17:53:46,536 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 17:53:46,539 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 17:53:46,553 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 17:53:46,564 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 17:53:46,574 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 17:53:46,579 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 17:53:46,889 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 17:53:46,891 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 17:53:46,891 - src.utils - INFO - Using CPU for processing
+2025-07-26 17:53:46,891 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 17:53:51,505 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 4.61s
+2025-07-26 17:53:51,505 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 17:53:51,505 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 17:53:51,505 - src.utils - INFO - Loading document: ai_healthcare.txt (984.0 B)
+2025-07-26 17:53:51,545 - src.utils - INFO - Successfully extracted 969 characters from ai_healthcare.txt
+2025-07-26 17:53:51,546 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:53:51,889 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:53:51,889 - src.utils - INFO - Starting document summarization with 3 methods
+2025-07-26 17:53:51,889 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:53:51,931 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:53:51,931 - src.utils - INFO - Generating summaries using methods: transformer, textrank, lsa
+2025-07-26 17:53:58,752 - src.utils - INFO - Document summarization completed in 6.86s
+2025-07-26 17:53:58,752 - src.utils - INFO - Loading document: ai_healthcare.txt (984.0 B)
+2025-07-26 17:53:58,752 - src.utils - INFO - Successfully extracted 969 characters from ai_healthcare.txt
+2025-07-26 17:53:58,752 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:53:58,774 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:53:58,774 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 17:53:58,774 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 17:53:58,803 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 17:53:58,803 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 17:53:58,842 - src.utils - INFO - Document summarization completed in 0.07s
+2025-07-26 18:09:44,744 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 18:09:44,744 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 18:10:05,083 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 18:10:08,491 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 18:10:08,936 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 18:10:08,937 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 18:10:09,100 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 18:10:09,102 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 18:10:09,102 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 18:10:09,129 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 18:10:09,337 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 18:10:09,406 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 18:10:09,406 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 18:10:10,420 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 18:10:10,424 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 18:10:10,426 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 18:10:10,458 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 18:10:10,458 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 18:10:10,458 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 18:10:10,529 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 18:10:10,541 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 18:10:10,592 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 18:10:10,592 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 18:10:11,740 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 18:10:11,740 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 18:10:11,740 - src.utils - INFO - Using CPU for processing
+2025-07-26 18:10:11,740 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 18:10:22,715 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 10.97s
+2025-07-26 18:10:22,715 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 18:10:22,715 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:05:57,845 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:02,150 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:20,686 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:22,299 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:22,546 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 22:06:22,546 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 22:06:22,546 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:06:22,546 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:06:22,546 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:06:22,565 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:06:25,341 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:06:25,379 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:06:25,379 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:06:25,841 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:06:25,841 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:06:25,841 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:06:25,855 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:25,855 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:06:25,855 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:06:25,863 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:06:25,880 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:06:25,888 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:06:25,888 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:06:26,285 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:06:26,285 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:06:26,285 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:06:26,285 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:06:31,522 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.24s
+2025-07-26 22:06:31,522 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:06:31,531 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:06:31,531 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:06:31,531 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:06:31,531 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:06:31,543 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:06:31,556 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:06:31,563 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:06:31,563 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:06:32,104 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:06:32,104 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:06:32,441 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:06:32,458 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:06:32,458 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:06:32,458 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:06:32,476 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:06:32,483 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:06:32,492 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:06:32,492 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:06:32,906 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:06:32,906 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:06:32,906 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:06:32,906 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:06:38,435 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.53s
+2025-07-26 22:06:38,435 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:06:38,435 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:06:38,435 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 22:06:38,435 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:06:38,474 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:06:38,474 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 22:06:38,519 - src.utils - INFO - Document summarization completed in 0.08s
+2025-07-26 22:35:44,535 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:35:44,535 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:35:55,899 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:35:57,439 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:35:57,669 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 22:35:57,669 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 22:35:57,669 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:35:57,669 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:35:57,669 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:35:57,683 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:35:57,802 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:35:57,834 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:35:57,834 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:35:58,283 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:35:58,283 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:35:58,283 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:35:58,297 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:35:58,300 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:35:58,301 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:35:58,316 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:35:58,324 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:35:58,327 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:35:58,327 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:35:58,707 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:35:58,707 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:35:58,707 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:35:58,707 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:36:04,125 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.42s
+2025-07-26 22:36:04,127 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:36:04,128 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:36:04,133 - src.utils - INFO - Loading document: tmpf064y4he.txt (2.37 KB)
+2025-07-26 22:36:04,155 - src.utils - INFO - Successfully extracted 2396 characters from tmpf064y4he.txt
+2025-07-26 22:36:04,155 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:04,630 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:04,634 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 22:36:04,634 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:04,703 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:04,703 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 22:36:04,829 - src.utils - INFO - Document summarization completed in 0.19s
+2025-07-26 22:36:04,844 - src.utils - INFO - Loading document: tmpzp3rw5d7.html (2.14 KB)
+2025-07-26 22:36:04,881 - src.utils - INFO - Successfully extracted 1446 characters from tmpzp3rw5d7.html
+2025-07-26 22:36:04,889 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:04,946 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:04,946 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 22:36:04,946 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:04,996 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:04,996 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 22:36:05,069 - src.utils - INFO - Document summarization completed in 0.12s
+2025-07-26 22:36:05,076 - src.utils - INFO - Loading document: tmpo9y3we40.md (3.1 KB)
+2025-07-26 22:36:05,112 - src.utils - INFO - Successfully extracted 3113 characters from tmpo9y3we40.md
+2025-07-26 22:36:05,112 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:05,189 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:05,189 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 22:36:05,189 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:05,265 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:05,265 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 22:36:05,383 - src.utils - INFO - Document summarization completed in 0.19s
+2025-07-26 22:36:05,383 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:36:05,383 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:05,383 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:05,399 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:05,406 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:05,410 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:05,410 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:05,797 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:05,797 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:05,797 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:36:05,815 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:36:05,815 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:05,815 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:05,840 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:05,849 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:05,852 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:05,852 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:06,371 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:06,371 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:06,371 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:36:06,371 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:36:11,943 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.57s
+2025-07-26 22:36:11,943 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:36:11,943 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:36:11,943 - src.utils - INFO - Loading document: tmpajzjzd02.txt (78.0 B)
+2025-07-26 22:36:11,975 - src.utils - INFO - Successfully extracted 78 characters from tmpajzjzd02.txt
+2025-07-26 22:36:11,975 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:11,994 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 22:36:11,994 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:12,032 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:12,037 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 22:36:12,037 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:12,073 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:12,073 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 22:36:12,094 - src.utils - INFO - Document summarization completed in 0.06s
+2025-07-26 22:36:12,094 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:12,096 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:12,096 - src.utils - INFO - Text preparation complete. Readiness score: 0.49
+2025-07-26 22:36:12,139 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:36:12,139 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:12,139 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:12,174 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:12,211 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:12,244 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:12,244 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:12,685 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:12,685 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:12,685 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:36:12,704 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:36:12,704 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:12,704 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:12,718 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:12,726 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:12,734 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:12,737 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:13,145 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:13,145 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:13,145 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:36:13,145 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:36:18,789 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.64s
+2025-07-26 22:36:18,789 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:36:18,789 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:36:18,795 - src.utils - INFO - Loading document: tmp2xx3kh_r.txt (1.25 KB)
+2025-07-26 22:36:18,834 - src.utils - INFO - Successfully extracted 1253 characters from tmp2xx3kh_r.txt
+2025-07-26 22:36:18,834 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:18,892 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:18,892 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 22:36:18,892 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:18,949 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 22:36:18,950 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 22:36:19,025 - src.utils - INFO - Document summarization completed in 0.13s
+2025-07-26 22:36:19,064 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 22:36:19,064 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:19,069 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:19,086 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:19,090 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:19,100 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:19,105 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:19,597 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:19,598 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:19,598 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 22:36:19,616 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 22:36:19,616 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 22:36:19,620 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 22:36:19,635 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 22:36:19,642 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 22:36:19,651 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 22:36:19,658 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 22:36:20,097 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 22:36:20,097 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 22:36:20,100 - src.utils - INFO - Using CPU for processing
+2025-07-26 22:36:20,100 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 22:36:26,166 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 6.07s
+2025-07-26 22:36:26,166 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 22:36:26,166 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 22:36:26,166 - src.utils - INFO - Loading document: tmp8sex03wf.txt (1.45 KB)
+2025-07-26 22:36:26,183 - src.utils - INFO - Successfully extracted 1462 characters from tmp8sex03wf.txt
+2025-07-26 22:36:26,183 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:26,246 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:26,246 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 22:36:26,246 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:26,297 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:26,297 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 22:36:26,337 - src.utils - INFO - Document summarization completed in 0.09s
+2025-07-26 22:36:26,559 - src.utils - INFO - Loading document: tmp1llk811j.txt (7.23 KB)
+2025-07-26 22:36:26,592 - src.utils - INFO - Successfully extracted 7310 characters from tmp1llk811j.txt
+2025-07-26 22:36:26,592 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:26,759 - src.utils - INFO - Splitting text of 6869 characters using smart method
+2025-07-26 22:36:26,759 - src.utils - INFO - Created 90 smart chunks
+2025-07-26 22:36:26,759 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:26,759 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 22:36:26,759 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:26,897 - src.utils - INFO - Splitting text of 6869 characters using smart method
+2025-07-26 22:36:26,897 - src.utils - INFO - Created 90 smart chunks
+2025-07-26 22:36:26,912 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:26,912 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 22:36:27,058 - src.utils - INFO - Document summarization completed in 0.30s
+2025-07-26 22:36:27,234 - src.utils - INFO - Loading document: tmpbuch2e5l.txt (18.07 KB)
+2025-07-26 22:36:27,257 - src.utils - INFO - Successfully extracted 18275 characters from tmpbuch2e5l.txt
+2025-07-26 22:36:27,258 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:27,639 - src.utils - INFO - Splitting text of 17174 characters using smart method
+2025-07-26 22:36:27,639 - src.utils - INFO - Created 105 smart chunks
+2025-07-26 22:36:27,642 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:27,642 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 22:36:27,642 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 22:36:28,006 - src.utils - INFO - Splitting text of 17174 characters using smart method
+2025-07-26 22:36:28,006 - src.utils - INFO - Created 105 smart chunks
+2025-07-26 22:36:28,015 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 22:36:28,015 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 22:36:28,519 - src.utils - INFO - Document summarization completed in 0.88s
+2025-07-26 23:09:23,827 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:09:23,827 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:09:35,304 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:09:36,934 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:09:37,171 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 23:09:37,171 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 23:09:37,171 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:09:37,171 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:09:37,171 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:09:37,185 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:09:38,082 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:09:38,114 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:09:38,121 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:09:38,573 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:09:38,573 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:09:38,573 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:09:38,586 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:09:38,588 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:09:38,589 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:09:38,605 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:09:38,612 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:09:38,617 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:09:38,617 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:09:39,007 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:09:39,009 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:09:39,009 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:09:39,009 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:09:44,409 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.40s
+2025-07-26 23:09:44,409 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:09:44,409 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:09:44,571 - src.utils - INFO - Loading document: tmp_75ine05.txt (203.0 B)
+2025-07-26 23:09:44,586 - src.utils - INFO - Successfully extracted 200 characters from tmp_75ine05.txt
+2025-07-26 23:09:44,589 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:44,886 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:44,886 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 23:09:44,888 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:44,905 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:44,907 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 23:09:44,957 - src.utils - INFO - Document summarization completed in 0.07s
+2025-07-26 23:09:45,264 - src.utils - INFO - Loading document: tmpb_ri4f5m.txt (1.66 KB)
+2025-07-26 23:09:45,285 - src.utils - INFO - Successfully extracted 1680 characters from tmpb_ri4f5m.txt
+2025-07-26 23:09:45,287 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:45,349 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:45,351 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 23:09:45,351 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:45,404 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:45,404 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 23:09:45,476 - src.utils - INFO - Document summarization completed in 0.12s
+2025-07-26 23:09:45,745 - src.utils - INFO - Loading document: tmpxqmn2_uy.txt (8.3 KB)
+2025-07-26 23:09:45,780 - src.utils - INFO - Successfully extracted 8400 characters from tmpxqmn2_uy.txt
+2025-07-26 23:09:45,780 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:45,926 - src.utils - INFO - Splitting text of 7909 characters using smart method
+2025-07-26 23:09:45,926 - src.utils - INFO - Created 93 smart chunks
+2025-07-26 23:09:45,926 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:45,926 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 23:09:45,926 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:46,086 - src.utils - INFO - Splitting text of 7909 characters using smart method
+2025-07-26 23:09:46,086 - src.utils - INFO - Created 93 smart chunks
+2025-07-26 23:09:46,086 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:46,086 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 23:09:46,404 - src.utils - INFO - Document summarization completed in 0.48s
+2025-07-26 23:09:46,704 - src.utils - INFO - Loading document: tmpc5wg2zpg.txt (41.5 KB)
+2025-07-26 23:09:46,722 - src.utils - INFO - Successfully extracted 42000 characters from tmpc5wg2zpg.txt
+2025-07-26 23:09:46,722 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:47,462 - src.utils - INFO - Splitting text of 39549 characters using smart method
+2025-07-26 23:09:47,464 - src.utils - INFO - Created 147 smart chunks
+2025-07-26 23:09:47,474 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:47,474 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 23:09:47,474 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:48,185 - src.utils - INFO - Splitting text of 39549 characters using smart method
+2025-07-26 23:09:48,185 - src.utils - INFO - Created 147 smart chunks
+2025-07-26 23:09:48,190 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:48,190 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 23:09:49,874 - src.utils - INFO - Document summarization completed in 2.40s
+2025-07-26 23:09:50,182 - src.utils - INFO - Loading document: tmp2bvav59m.txt (166.02 KB)
+2025-07-26 23:09:50,207 - src.utils - INFO - Successfully extracted 168000 characters from tmp2bvav59m.txt
+2025-07-26 23:09:50,207 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:53,492 - src.utils - INFO - Splitting text of 158199 characters using smart method
+2025-07-26 23:09:53,502 - src.utils - INFO - Created 347 smart chunks
+2025-07-26 23:09:53,533 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:53,539 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-26 23:09:53,539 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:09:56,840 - src.utils - INFO - Splitting text of 158199 characters using smart method
+2025-07-26 23:09:56,842 - src.utils - INFO - Created 347 smart chunks
+2025-07-26 23:09:56,884 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:09:56,884 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-26 23:10:07,682 - src.utils - INFO - Document summarization completed in 14.14s
+2025-07-26 23:10:07,822 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:10:07,822 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:07,822 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:07,839 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:07,853 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:07,878 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:07,882 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:08,309 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:08,309 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:08,309 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:10:08,322 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:10:08,322 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:08,324 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:08,347 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:08,357 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:08,362 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:08,362 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:08,798 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:08,798 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:08,798 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:10:08,798 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:10:14,267 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.47s
+2025-07-26 23:10:14,269 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:10:14,269 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:10:14,273 - src.utils - INFO - Loading document: tmpe17hua5a.txt (587.0 B)
+2025-07-26 23:10:14,295 - src.utils - INFO - Successfully extracted 575 characters from tmpe17hua5a.txt
+2025-07-26 23:10:14,295 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:14,324 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:14,324 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:14,324 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:14,350 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:14,350 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:14,366 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-26 23:10:14,374 - src.utils - INFO - Loading document: tmpcp9pxip0.txt (2.87 KB)
+2025-07-26 23:10:14,418 - src.utils - INFO - Successfully extracted 2875 characters from tmpcp9pxip0.txt
+2025-07-26 23:10:14,419 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:14,481 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:14,481 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:14,481 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:14,549 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:14,549 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:14,615 - src.utils - INFO - Document summarization completed in 0.13s
+2025-07-26 23:10:14,615 - src.utils - INFO - Loading document: tmpg7cjovsw.txt (8.6 KB)
+2025-07-26 23:10:14,651 - src.utils - INFO - Successfully extracted 8625 characters from tmpg7cjovsw.txt
+2025-07-26 23:10:14,651 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:14,844 - src.utils - INFO - Splitting text of 7064 characters using smart method
+2025-07-26 23:10:14,847 - src.utils - INFO - Created 91 smart chunks
+2025-07-26 23:10:14,847 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:14,847 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:14,847 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:15,030 - src.utils - INFO - Splitting text of 7064 characters using smart method
+2025-07-26 23:10:15,030 - src.utils - INFO - Created 91 smart chunks
+2025-07-26 23:10:15,032 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:15,032 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:15,227 - src.utils - INFO - Document summarization completed in 0.38s
+2025-07-26 23:10:15,234 - src.utils - INFO - Loading document: tmpxaaaveup.txt (22.93 KB)
+2025-07-26 23:10:15,254 - src.utils - INFO - Successfully extracted 23000 characters from tmpxaaaveup.txt
+2025-07-26 23:10:15,254 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:15,747 - src.utils - INFO - Splitting text of 18839 characters using smart method
+2025-07-26 23:10:15,751 - src.utils - INFO - Created 107 smart chunks
+2025-07-26 23:10:15,751 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:15,751 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:15,751 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:16,230 - src.utils - INFO - Splitting text of 18839 characters using smart method
+2025-07-26 23:10:16,232 - src.utils - INFO - Created 107 smart chunks
+2025-07-26 23:10:16,237 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:16,237 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:16,854 - src.utils - INFO - Document summarization completed in 1.10s
+2025-07-26 23:10:16,858 - src.utils - INFO - Loading document: tmpmerm9js0.txt (1.26 KB)
+2025-07-26 23:10:16,889 - src.utils - INFO - Successfully extracted 1271 characters from tmpmerm9js0.txt
+2025-07-26 23:10:16,891 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:16,930 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:16,930 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:16,930 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:16,970 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:16,970 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:17,006 - src.utils - INFO - Document summarization completed in 0.08s
+2025-07-26 23:10:17,011 - src.utils - INFO - Loading document: tmpn8h8ui_3.txt (6.3 KB)
+2025-07-26 23:10:17,044 - src.utils - INFO - Successfully extracted 6355 characters from tmpn8h8ui_3.txt
+2025-07-26 23:10:17,044 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:17,167 - src.utils - INFO - Splitting text of 5519 characters using smart method
+2025-07-26 23:10:17,167 - src.utils - INFO - Created 89 smart chunks
+2025-07-26 23:10:17,167 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:17,167 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:17,167 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:17,267 - src.utils - INFO - Splitting text of 5519 characters using smart method
+2025-07-26 23:10:17,267 - src.utils - INFO - Created 89 smart chunks
+2025-07-26 23:10:17,267 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:17,267 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:17,397 - src.utils - INFO - Document summarization completed in 0.23s
+2025-07-26 23:10:17,397 - src.utils - INFO - Loading document: tmpz5cu82w3.txt (18.9 KB)
+2025-07-26 23:10:17,429 - src.utils - INFO - Successfully extracted 19065 characters from tmpz5cu82w3.txt
+2025-07-26 23:10:17,429 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:17,745 - src.utils - INFO - Splitting text of 16559 characters using smart method
+2025-07-26 23:10:17,745 - src.utils - INFO - Created 107 smart chunks
+2025-07-26 23:10:17,745 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:17,745 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:17,745 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:18,059 - src.utils - INFO - Splitting text of 16559 characters using smart method
+2025-07-26 23:10:18,059 - src.utils - INFO - Created 107 smart chunks
+2025-07-26 23:10:18,059 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:18,059 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:18,460 - src.utils - INFO - Document summarization completed in 0.72s
+2025-07-26 23:10:18,467 - src.utils - INFO - Loading document: tmp0t9txxvv.txt (50.39 KB)
+2025-07-26 23:10:18,494 - src.utils - INFO - Successfully extracted 50840 characters from tmp0t9txxvv.txt
+2025-07-26 23:10:18,494 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:19,339 - src.utils - INFO - Splitting text of 44159 characters using smart method
+2025-07-26 23:10:19,343 - src.utils - INFO - Created 150 smart chunks
+2025-07-26 23:10:19,351 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:19,353 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:19,353 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:20,299 - src.utils - INFO - Splitting text of 44159 characters using smart method
+2025-07-26 23:10:20,299 - src.utils - INFO - Created 150 smart chunks
+2025-07-26 23:10:20,315 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:20,317 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:21,974 - src.utils - INFO - Document summarization completed in 2.62s
+2025-07-26 23:10:21,974 - src.utils - INFO - Loading document: tmpmc1v46up.txt (1.63 KB)
+2025-07-26 23:10:22,000 - src.utils - INFO - Successfully extracted 1639 characters from tmpmc1v46up.txt
+2025-07-26 23:10:22,000 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:22,043 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:22,043 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:22,043 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:22,093 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:22,093 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:22,127 - src.utils - INFO - Document summarization completed in 0.08s
+2025-07-26 23:10:22,133 - src.utils - INFO - Loading document: tmpijoz3w4i.txt (8.13 KB)
+2025-07-26 23:10:22,161 - src.utils - INFO - Successfully extracted 8195 characters from tmpijoz3w4i.txt
+2025-07-26 23:10:22,161 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:22,317 - src.utils - INFO - Splitting text of 7009 characters using smart method
+2025-07-26 23:10:22,317 - src.utils - INFO - Created 90 smart chunks
+2025-07-26 23:10:22,317 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:22,321 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:22,321 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:22,447 - src.utils - INFO - Splitting text of 7009 characters using smart method
+2025-07-26 23:10:22,447 - src.utils - INFO - Created 90 smart chunks
+2025-07-26 23:10:22,463 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:22,463 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:22,612 - src.utils - INFO - Document summarization completed in 0.29s
+2025-07-26 23:10:22,618 - src.utils - INFO - Loading document: tmpfftsap77.txt (24.4 KB)
+2025-07-26 23:10:22,640 - src.utils - INFO - Successfully extracted 24585 characters from tmpfftsap77.txt
+2025-07-26 23:10:22,640 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:23,064 - src.utils - INFO - Splitting text of 21029 characters using smart method
+2025-07-26 23:10:23,064 - src.utils - INFO - Created 110 smart chunks
+2025-07-26 23:10:23,064 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:23,073 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:23,074 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:23,459 - src.utils - INFO - Splitting text of 21029 characters using smart method
+2025-07-26 23:10:23,460 - src.utils - INFO - Created 110 smart chunks
+2025-07-26 23:10:23,464 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:23,466 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:24,048 - src.utils - INFO - Document summarization completed in 0.97s
+2025-07-26 23:10:24,056 - src.utils - INFO - Loading document: tmpzq355q6m.txt (65.08 KB)
+2025-07-26 23:10:24,073 - src.utils - INFO - Successfully extracted 65560 characters from tmpzq355q6m.txt
+2025-07-26 23:10:24,073 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:25,169 - src.utils - INFO - Splitting text of 56079 characters using smart method
+2025-07-26 23:10:25,169 - src.utils - INFO - Created 160 smart chunks
+2025-07-26 23:10:25,186 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:25,186 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:25,187 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:26,278 - src.utils - INFO - Splitting text of 56079 characters using smart method
+2025-07-26 23:10:26,278 - src.utils - INFO - Created 160 smart chunks
+2025-07-26 23:10:26,289 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:26,292 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:28,854 - src.utils - INFO - Document summarization completed in 3.67s
+2025-07-26 23:10:28,885 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:10:28,885 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:28,885 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:28,903 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:28,913 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:28,921 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:28,921 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:29,400 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:29,402 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:29,402 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:10:29,408 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:10:29,408 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:29,408 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:29,434 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:29,441 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:29,449 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:29,449 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:29,874 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:29,874 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:29,874 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:10:29,874 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:10:35,491 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.62s
+2025-07-26 23:10:35,491 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:10:35,491 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:10:35,696 - src.utils - INFO - Loading document: tmpu8jvipj6.txt (2.64 KB)
+2025-07-26 23:10:35,731 - src.utils - INFO - Successfully extracted 2700 characters from tmpu8jvipj6.txt
+2025-07-26 23:10:35,873 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:35,971 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:36,130 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:36,132 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:36,216 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:36,216 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:36,409 - src.utils - INFO - Document summarization completed in 0.28s
+2025-07-26 23:10:36,717 - src.utils - INFO - Loading document: tmpinfhkk35.html (18.7 KB)
+2025-07-26 23:10:36,879 - src.utils - INFO - Successfully extracted 5149 characters from tmpinfhkk35.html
+2025-07-26 23:10:37,037 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:37,157 - src.utils - INFO - Splitting text of 5149 characters using smart method
+2025-07-26 23:10:37,157 - src.utils - INFO - Created 89 smart chunks
+2025-07-26 23:10:37,157 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:37,313 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:37,313 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:37,430 - src.utils - INFO - Splitting text of 5149 characters using smart method
+2025-07-26 23:10:37,430 - src.utils - INFO - Created 89 smart chunks
+2025-07-26 23:10:37,433 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:10:37,433 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:37,545 - src.utils - INFO - Document summarization completed in 0.23s
+2025-07-26 23:10:37,747 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:10:37,747 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:37,747 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:37,764 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:37,770 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:37,780 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:37,783 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:38,164 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:38,177 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:38,178 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:10:38,190 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:10:38,190 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:10:38,192 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:10:38,197 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:10:38,213 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:10:38,221 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:10:38,223 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:10:38,661 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:10:38,663 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:10:38,663 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:10:38,663 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:10:44,321 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.66s
+2025-07-26 23:10:44,323 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:10:44,323 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:10:44,536 - src.utils - INFO - Loading document: tmp__z1hyyv.txt (34.47 KB)
+2025-07-26 23:10:44,571 - src.utils - INFO - Successfully extracted 34800 characters from tmp__z1hyyv.txt
+2025-07-26 23:10:44,574 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:45,187 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:45,187 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:45,205 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:45,205 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:45,205 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:45,820 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:45,820 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:45,820 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:45,820 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:47,515 - src.utils - INFO - Document summarization completed in 2.31s
+2025-07-26 23:10:47,522 - src.utils - INFO - Loading document: tmprfx90pp3.txt (34.47 KB)
+2025-07-26 23:10:47,547 - src.utils - INFO - Successfully extracted 34800 characters from tmprfx90pp3.txt
+2025-07-26 23:10:47,547 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:48,174 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:48,174 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:48,180 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:48,180 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:48,180 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:48,777 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:48,778 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:48,786 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:48,786 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:50,467 - src.utils - INFO - Document summarization completed in 2.29s
+2025-07-26 23:10:50,474 - src.utils - INFO - Loading document: tmptr0kiv6f.txt (34.47 KB)
+2025-07-26 23:10:50,492 - src.utils - INFO - Successfully extracted 34800 characters from tmptr0kiv6f.txt
+2025-07-26 23:10:50,492 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:51,163 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:51,163 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:51,171 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:51,171 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:51,171 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:51,751 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:51,751 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:51,751 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:51,767 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:53,382 - src.utils - INFO - Document summarization completed in 2.21s
+2025-07-26 23:10:53,394 - src.utils - INFO - Loading document: tmp5_z4p876.txt (34.47 KB)
+2025-07-26 23:10:53,407 - src.utils - INFO - Successfully extracted 34800 characters from tmp5_z4p876.txt
+2025-07-26 23:10:53,407 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:54,043 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:54,043 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:54,054 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:54,054 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:54,054 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:54,686 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:54,686 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:54,694 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:54,694 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:56,339 - src.utils - INFO - Document summarization completed in 2.28s
+2025-07-26 23:10:56,339 - src.utils - INFO - Loading document: tmp4xt8z2bf.txt (34.47 KB)
+2025-07-26 23:10:56,368 - src.utils - INFO - Successfully extracted 34800 characters from tmp4xt8z2bf.txt
+2025-07-26 23:10:56,368 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:56,959 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:56,959 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:56,959 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:56,959 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:56,959 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:57,591 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:57,591 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:57,607 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:57,607 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:10:59,234 - src.utils - INFO - Document summarization completed in 2.27s
+2025-07-26 23:10:59,245 - src.utils - INFO - Loading document: tmpk2f40i54.txt (34.47 KB)
+2025-07-26 23:10:59,267 - src.utils - INFO - Successfully extracted 34800 characters from tmpk2f40i54.txt
+2025-07-26 23:10:59,267 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:10:59,871 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:10:59,871 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:10:59,871 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:10:59,871 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:10:59,883 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:00,473 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:00,484 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:00,492 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:00,492 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:11:02,084 - src.utils - INFO - Document summarization completed in 2.20s
+2025-07-26 23:11:02,084 - src.utils - INFO - Loading document: tmpwba54ncc.txt (34.47 KB)
+2025-07-26 23:11:02,110 - src.utils - INFO - Successfully extracted 34800 characters from tmpwba54ncc.txt
+2025-07-26 23:11:02,110 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:02,733 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:02,735 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:02,745 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:02,745 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:11:02,745 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:03,365 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:03,367 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:03,367 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:03,367 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:11:04,994 - src.utils - INFO - Document summarization completed in 2.25s
+2025-07-26 23:11:04,994 - src.utils - INFO - Loading document: tmpl_tkg7w_.txt (34.47 KB)
+2025-07-26 23:11:05,023 - src.utils - INFO - Successfully extracted 34800 characters from tmpl_tkg7w_.txt
+2025-07-26 23:11:05,023 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:05,668 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:05,669 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:05,675 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:05,675 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:11:05,677 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:06,271 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:06,271 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:06,277 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:06,280 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:11:08,048 - src.utils - INFO - Document summarization completed in 2.37s
+2025-07-26 23:11:08,055 - src.utils - INFO - Loading document: tmpyidnpv2a.txt (34.47 KB)
+2025-07-26 23:11:08,120 - src.utils - INFO - Successfully extracted 34800 characters from tmpyidnpv2a.txt
+2025-07-26 23:11:08,122 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:08,849 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:08,849 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:08,856 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:08,856 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:11:08,856 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:09,520 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:09,520 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:09,533 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:09,534 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:11:11,352 - src.utils - INFO - Document summarization completed in 2.50s
+2025-07-26 23:11:11,352 - src.utils - INFO - Loading document: tmpi48uc8d0.txt (34.47 KB)
+2025-07-26 23:11:11,384 - src.utils - INFO - Successfully extracted 34800 characters from tmpi48uc8d0.txt
+2025-07-26 23:11:11,388 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:12,024 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:12,026 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:12,033 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:12,034 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:11:12,034 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:11:12,667 - src.utils - INFO - Splitting text of 30399 characters using smart method
+2025-07-26 23:11:12,669 - src.utils - INFO - Created 130 smart chunks
+2025-07-26 23:11:12,677 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-26 23:11:12,677 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:11:14,416 - src.utils - INFO - Document summarization completed in 2.38s
+2025-07-26 23:22:47,197 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:22:47,197 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:22:57,683 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:22:59,146 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:22:59,374 - src.utils - WARNING - Gensim import failed: No module named 'gensim.summarization'
+2025-07-26 23:22:59,374 - src.utils - INFO - Gensim summarization disabled - other methods will work fine
+2025-07-26 23:22:59,374 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:22:59,374 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:22:59,374 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:22:59,388 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:22:59,511 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:22:59,547 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:22:59,551 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:22:59,973 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:22:59,973 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:22:59,973 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:22:59,997 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:22:59,997 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:23:00,007 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:23:00,027 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:23:00,031 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:23:00,040 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:23:00,047 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:23:00,396 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:23:00,396 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:23:00,396 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:23:00,407 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:23:05,772 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.36s
+2025-07-26 23:23:05,772 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:23:05,772 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:23:05,772 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:05,802 - src.utils - INFO - Text preparation complete. Readiness score: 0.49
+2025-07-26 23:23:05,802 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:05,809 - src.utils - INFO - Text preparation complete. Readiness score: 0.49
+2025-07-26 23:23:05,820 - src.utils - INFO - Loading document: tmp6w1ml_zn.txt (600.0 B)
+2025-07-26 23:23:05,841 - src.utils - INFO - Successfully extracted 300 characters from tmp6w1ml_zn.txt
+2025-07-26 23:23:05,841 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:05,843 - src.utils - INFO - Loading document: tmpaynj1lua.txt (39.0 B)
+2025-07-26 23:23:05,868 - src.utils - INFO - Successfully extracted 28 characters from tmpaynj1lua.txt
+2025-07-26 23:23:05,870 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,254 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:23:06,270 - src.utils - INFO - Loading document: tmp4z_qnoyw.txt (27.0 B)
+2025-07-26 23:23:06,293 - src.utils - INFO - Successfully extracted 27 characters from tmp4z_qnoyw.txt
+2025-07-26 23:23:06,293 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,298 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:23:06,305 - src.utils - INFO - Loading document: tmpy40s__7v.txt (97.66 KB)
+2025-07-26 23:23:06,327 - src.utils - INFO - Successfully extracted 100000 characters from tmpy40s__7v.txt
+2025-07-26 23:23:06,328 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,502 - src.utils - INFO - Splitting text of 100000 characters using smart method
+2025-07-26 23:23:06,502 - src.utils - INFO - Created 219 smart chunks
+2025-07-26 23:23:06,521 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:23:06,525 - src.utils - INFO - Loading document: tmph49oddl6.txt (26.0 B)
+2025-07-26 23:23:06,535 - src.utils - INFO - Successfully extracted 26 characters from tmph49oddl6.txt
+2025-07-26 23:23:06,535 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,542 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 23:23:06,551 - src.utils - INFO - Text preparation complete. Readiness score: 0.85
+2025-07-26 23:23:06,577 - src.utils - INFO - Loading document: tmpoy2xdqle.txt (500.0 B)
+2025-07-26 23:23:06,600 - src.utils - INFO - Successfully extracted 500 characters from tmpoy2xdqle.txt
+2025-07-26 23:23:06,600 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,604 - src.utils - WARNING - Language detection failed: No features in text.
+2025-07-26 23:23:06,604 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-26 23:23:06,612 - src.utils - INFO - Loading document: tmpxrab8_0x.txt (71.0 B)
+2025-07-26 23:23:06,628 - src.utils - INFO - Successfully extracted 20 characters from tmpxrab8_0x.txt
+2025-07-26 23:23:06,629 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:06,641 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:23:06,645 - src.utils - INFO - Loading document: tmp77c3sk9k.pdf (48.0 B)
+2025-07-26 23:23:06,664 - src.utils - ERROR - PDF extraction failed: No /Root object! - Is this really a PDF?
+2025-07-26 23:23:06,664 - src.utils - ERROR - Error loading document C:\Users\SUMANT~1.DEV\AppData\Local\Temp\tmp77c3sk9k.pdf: Unable to extract text from PDF: No /Root object! - Is this really a PDF?
+2025-07-26 23:23:06,669 - src.utils - INFO - Loading document: tmp4u3awwrc.docx (25.0 B)
+2025-07-26 23:23:06,703 - src.utils - ERROR - Word document extraction failed: Package not found at 'C:\Users\SUMANT~1.DEV\AppData\Local\Temp\tmp4u3awwrc.docx'
+2025-07-26 23:23:06,703 - src.utils - ERROR - Error loading document C:\Users\SUMANT~1.DEV\AppData\Local\Temp\tmp4u3awwrc.docx: Unable to extract text from Word document: Package not found at 'C:\Users\SUMANT~1.DEV\AppData\Local\Temp\tmp4u3awwrc.docx'
+2025-07-26 23:23:06,710 - src.utils - INFO - Loading document: tmp77y2lsxr.txt (0 B)
+2025-07-26 23:23:06,710 - src.utils - WARNING - Very little text extracted from tmp77y2lsxr.txt
+2025-07-26 23:23:06,710 - src.utils - INFO - Successfully extracted 0 characters from tmp77y2lsxr.txt
+2025-07-26 23:23:06,719 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:23:06,719 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:23:06,719 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:23:06,733 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:23:06,733 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:23:06,743 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:23:06,743 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:23:07,121 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:23:07,121 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:23:07,121 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:23:07,125 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:23:07,125 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:23:07,136 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:23:07,150 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:23:07,160 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:23:07,166 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:23:07,168 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:23:07,543 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:23:07,543 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:23:07,543 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:23:07,543 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:23:12,821 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.28s
+2025-07-26 23:23:12,821 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:23:12,821 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:23:12,844 - src.utils - INFO - Loading document: tmp0vkn2fp3.txt (1.02 MB)
+2025-07-26 23:23:12,888 - src.utils - INFO - Successfully extracted 1055000 characters from tmp0vkn2fp3.txt
+2025-07-26 23:23:12,888 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:23:55,642 - src.utils - INFO - Splitting text of 929999 characters using smart method
+2025-07-26 23:23:55,658 - src.utils - INFO - Created 1509 smart chunks
+2025-07-26 23:23:55,873 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:23:55,873 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:23:55,873 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:24:36,142 - src.utils - INFO - Splitting text of 929999 characters using smart method
+2025-07-26 23:24:36,155 - src.utils - INFO - Created 1509 smart chunks
+2025-07-26 23:24:36,326 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:24:36,326 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:16,369 - src.utils - INFO - Document summarization completed in 1160.50s
+2025-07-26 23:43:16,421 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:16,421 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:16,421 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:16,425 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:16,425 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:16,425 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:16,425 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:16,425 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:16,425 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:16,469 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:16,469 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:16,469 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:16,486 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:16,491 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:16,492 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:16,502 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:16,502 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:16,515 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:16,515 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:16,515 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:16,520 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:17,705 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:17,708 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:17,708 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:17,708 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:17,711 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:17,711 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:17,711 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:17,711 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:17,714 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:17,739 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:17,739 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:17,739 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:17,739 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:17,739 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:17,747 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:17,748 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:17,748 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:17,749 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:17,776 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:17,785 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:17,789 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:17,805 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:17,808 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:17,809 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:17,822 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:17,822 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:17,822 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:17,822 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:17,822 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:17,866 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:18,848 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:18,859 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:18,861 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:18,873 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:18,888 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:18,893 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:18,897 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:18,899 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:18,907 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:18,907 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:18,911 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:18,911 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:31,183 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 12.31s
+2025-07-26 23:43:31,183 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:31,183 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:31,183 - src.utils - INFO - Loading document: tmpanenaygw.txt (4.38 KB)
+2025-07-26 23:43:31,230 - src.utils - INFO - Successfully extracted 4420 characters from tmpanenaygw.txt
+2025-07-26 23:43:31,230 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:31,348 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 12.44s
+2025-07-26 23:43:31,348 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:31,348 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:31,348 - src.utils - INFO - Loading document: tmpgo7fmenr.txt (4.38 KB)
+2025-07-26 23:43:31,372 - src.utils - INFO - Successfully extracted 4420 characters from tmpgo7fmenr.txt
+2025-07-26 23:43:31,372 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:31,428 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:31,428 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:31,428 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:31,543 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:31,547 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:31,547 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:31,582 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:31,582 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:31,727 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:31,727 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:31,812 - src.utils - INFO - Document summarization completed in 0.38s
+2025-07-26 23:43:31,812 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:31,812 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:31,812 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:31,879 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:31,905 - src.utils - INFO - Document summarization completed in 0.36s
+2025-07-26 23:43:31,905 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:31,905 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:31,905 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:31,917 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:31,943 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:31,950 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:31,950 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:32,133 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:32,238 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:32,327 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:32,706 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:32,721 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:32,722 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:32,724 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:32,724 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:32,724 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:32,940 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:33,170 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:33,204 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:33,204 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:33,204 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:33,212 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:33,220 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:33,220 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:33,224 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:33,224 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:33,453 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:33,624 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 14.72s
+2025-07-26 23:43:33,626 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:33,626 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:33,637 - src.utils - INFO - Loading document: tmpdquhdgm9.txt (4.38 KB)
+2025-07-26 23:43:33,639 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:33,655 - src.utils - INFO - Successfully extracted 4420 characters from tmpdquhdgm9.txt
+2025-07-26 23:43:33,655 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:33,704 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:33,704 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:33,704 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:33,704 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:33,721 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:33,725 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:34,347 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:34,347 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:34,349 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:34,350 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:34,383 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:34,383 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:34,385 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:34,473 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:34,473 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:34,574 - src.utils - INFO - Document summarization completed in 0.19s
+2025-07-26 23:43:41,652 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 7.95s
+2025-07-26 23:43:41,652 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:41,652 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:41,652 - src.utils - INFO - Loading document: tmpj6mpb_js.txt (4.38 KB)
+2025-07-26 23:43:41,680 - src.utils - INFO - Successfully extracted 4420 characters from tmpj6mpb_js.txt
+2025-07-26 23:43:41,680 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:41,775 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:41,777 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:41,777 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:41,863 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:41,863 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:41,977 - src.utils - INFO - Document summarization completed in 0.20s
+2025-07-26 23:43:44,838 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 10.49s
+2025-07-26 23:43:44,838 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:44,838 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:44,854 - src.utils - INFO - Loading document: tmp8s5rjsmw.txt (4.38 KB)
+2025-07-26 23:43:44,902 - src.utils - INFO - Successfully extracted 4420 characters from tmp8s5rjsmw.txt
+2025-07-26 23:43:44,902 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:44,979 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:44,979 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:44,979 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:45,071 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:43:45,071 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:43:45,167 - src.utils - INFO - Document summarization completed in 0.19s
+2025-07-26 23:43:45,336 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:45,353 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:45,353 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:45,355 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:45,376 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:45,379 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:45,391 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:45,394 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:45,756 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:45,756 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:45,756 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:45,756 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:50,674 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 4.91s
+2025-07-26 23:43:50,677 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:50,677 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:50,677 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:50,677 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:50,677 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:50,677 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:50,677 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:50,692 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:50,709 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:50,718 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:50,723 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:50,723 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:51,100 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:51,100 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:51,100 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:51,100 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:43:56,389 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.29s
+2025-07-26 23:43:56,389 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:43:56,389 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:43:56,395 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:43:56,395 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:43:56,484 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-26 23:43:56,484 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:56,484 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:56,507 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:56,515 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:56,519 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:56,519 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:56,901 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:56,901 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:56,901 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-26 23:43:56,917 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-26 23:43:56,917 - src.utils - INFO - Initializing TextProcessor...
+2025-07-26 23:43:56,921 - src.utils - INFO - Setting up NLTK resources...
+2025-07-26 23:43:56,931 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-26 23:43:56,943 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-26 23:43:56,946 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-26 23:43:56,946 - src.utils - INFO - NLTK setup completed successfully
+2025-07-26 23:43:57,366 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-26 23:43:57,376 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-26 23:43:57,376 - src.utils - INFO - Using CPU for processing
+2025-07-26 23:43:57,376 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-26 23:44:02,809 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 5.43s
+2025-07-26 23:44:02,809 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-26 23:44:02,809 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-26 23:44:02,809 - src.utils - INFO - Loading document: tmp0sgzrisd.txt (3.0 B)
+2025-07-26 23:44:02,809 - src.utils - WARNING - Very little text extracted from tmp0sgzrisd.txt
+2025-07-26 23:44:02,809 - src.utils - INFO - Successfully extracted 3 characters from tmp0sgzrisd.txt
+2025-07-26 23:44:02,809 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,822 - src.utils - INFO - Text preparation complete. Readiness score: 0.49
+2025-07-26 23:44:02,824 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:44:02,824 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,833 - src.utils - INFO - Text preparation complete. Readiness score: 0.49
+2025-07-26 23:44:02,834 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:44:02,840 - src.utils - INFO - Document summarization completed in 0.02s
+2025-07-26 23:44:02,845 - src.utils - INFO - Loading document: tmpd7_iarag.txt (35.0 B)
+2025-07-26 23:44:02,879 - src.utils - INFO - Successfully extracted 35 characters from tmpd7_iarag.txt
+2025-07-26 23:44:02,880 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,896 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:44:02,897 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:44:02,897 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,907 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:44:02,907 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:44:02,922 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-26 23:44:02,923 - src.utils - INFO - Loading document: tmp9a0awej6.txt (32.0 B)
+2025-07-26 23:44:02,948 - src.utils - INFO - Successfully extracted 32 characters from tmp9a0awej6.txt
+2025-07-26 23:44:02,948 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,965 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:44:02,965 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:44:02,965 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:02,982 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-26 23:44:02,988 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:44:03,015 - src.utils - INFO - Document summarization completed in 0.05s
+2025-07-26 23:44:03,021 - src.utils - INFO - Loading document: tmpj38x_pga.txt (99.0 B)
+2025-07-26 23:44:03,053 - src.utils - INFO - Successfully extracted 99 characters from tmpj38x_pga.txt
+2025-07-26 23:44:03,053 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:03,086 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:44:03,086 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:44:03,086 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:03,104 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:44:03,104 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-26 23:44:03,128 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-26 23:44:03,136 - src.utils - INFO - Loading document: tmpu7hxty9y.txt (234.38 KB)
+2025-07-26 23:44:03,216 - src.utils - INFO - Successfully extracted 240000 characters from tmpu7hxty9y.txt
+2025-07-26 23:44:03,216 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:11,727 - src.utils - INFO - Splitting text of 239999 characters using smart method
+2025-07-26 23:44:11,730 - src.utils - INFO - Created 414 smart chunks
+2025-07-26 23:44:11,794 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:44:11,794 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-26 23:44:11,794 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-26 23:44:19,885 - src.utils - INFO - Splitting text of 239999 characters using smart method
+2025-07-26 23:44:19,885 - src.utils - INFO - Created 414 smart chunks
+2025-07-26 23:44:19,949 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-26 23:44:19,949 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:52,455 - src.utils - INFO - Document summarization completed in 1000.66s
+2025-07-27 00:00:52,471 - src.utils - INFO - Loading document: tmpo2qq93cj.txt (116.0 B)
+2025-07-27 00:00:52,501 - src.utils - INFO - Successfully extracted 116 characters from tmpo2qq93cj.txt
+2025-07-27 00:00:52,501 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,521 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:52,529 - src.utils - INFO - Loading document: tmpr4pij3t7.txt (167.0 B)
+2025-07-27 00:00:52,545 - src.utils - INFO - Successfully extracted 129 characters from tmpr4pij3t7.txt
+2025-07-27 00:00:52,545 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,578 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:52,584 - src.utils - INFO - Loading document: tmp8j89grr6.txt (507.0 B)
+2025-07-27 00:00:52,601 - src.utils - INFO - Successfully extracted 197 characters from tmp8j89grr6.txt
+2025-07-27 00:00:52,601 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,623 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,634 - src.utils - INFO - Loading document: tmp6bov5oh9.txt (146.0 B)
+2025-07-27 00:00:52,657 - src.utils - INFO - Successfully extracted 107 characters from tmp6bov5oh9.txt
+2025-07-27 00:00:52,657 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,669 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:52,675 - src.utils - INFO - Loading document: tmp43ne8j26.txt (121.0 B)
+2025-07-27 00:00:52,702 - src.utils - INFO - Successfully extracted 113 characters from tmp43ne8j26.txt
+2025-07-27 00:00:52,702 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,725 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,729 - src.utils - INFO - Loading document: tmpr3xghmcp.txt (147.0 B)
+2025-07-27 00:00:52,752 - src.utils - INFO - Successfully extracted 138 characters from tmpr3xghmcp.txt
+2025-07-27 00:00:52,752 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,767 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:52,771 - src.utils - INFO - Loading document: tmpg3411p_s.txt (116.0 B)
+2025-07-27 00:00:52,785 - src.utils - INFO - Successfully extracted 111 characters from tmpg3411p_s.txt
+2025-07-27 00:00:52,785 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,801 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,808 - src.utils - INFO - Loading document: tmpjkahzl6p.txt (34.0 B)
+2025-07-27 00:00:52,836 - src.utils - INFO - Successfully extracted 34 characters from tmpjkahzl6p.txt
+2025-07-27 00:00:52,836 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,852 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-27 00:00:52,854 - src.utils - INFO - Loading document: tmpihw881s0.txt (74.0 B)
+2025-07-27 00:00:52,884 - src.utils - INFO - Successfully extracted 74 characters from tmpihw881s0.txt
+2025-07-27 00:00:52,885 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,890 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,900 - src.utils - INFO - Loading document: tmpiuu7quea.txt (59.0 B)
+2025-07-27 00:00:52,920 - src.utils - INFO - Successfully extracted 51 characters from tmpiuu7quea.txt
+2025-07-27 00:00:52,920 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,931 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,934 - src.utils - INFO - Loading document: tmpc5o6go74.txt (39.0 B)
+2025-07-27 00:00:52,951 - src.utils - INFO - Successfully extracted 39 characters from tmpc5o6go74.txt
+2025-07-27 00:00:52,951 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:52,955 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:52,969 - src.utils - INFO - Loading document: tmpnsgdd09d.txt (3.17 KB)
+2025-07-27 00:00:52,995 - src.utils - INFO - Successfully extracted 3250 characters from tmpnsgdd09d.txt
+2025-07-27 00:00:52,995 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:53,069 - src.utils - INFO - Text preparation complete. Readiness score: 0.88
+2025-07-27 00:00:53,069 - src.utils - INFO - Loading document: tmpx4iaux0e.txt (73.0 B)
+2025-07-27 00:00:53,089 - src.utils - INFO - Successfully extracted 70 characters from tmpx4iaux0e.txt
+2025-07-27 00:00:53,089 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:53,116 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:53,151 - src.utils - INFO - DocumentLoader initialized with support for: .pdf, .docx, .txt, .xlsx, .pptx, .html, .md
+2025-07-27 00:00:53,152 - src.utils - INFO - Initializing TextProcessor...
+2025-07-27 00:00:53,152 - src.utils - INFO - Setting up NLTK resources...
+2025-07-27 00:00:53,152 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-27 00:00:53,174 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-27 00:00:53,176 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-27 00:00:53,176 - src.utils - INFO - NLTK setup completed successfully
+2025-07-27 00:00:53,580 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-27 00:00:53,580 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-27 00:00:53,580 - src.utils - INFO - Initializing DocumentSummarizer...
+2025-07-27 00:00:53,597 - src.utils - INFO - Logging initialized with level: INFO
+2025-07-27 00:00:53,597 - src.utils - INFO - Initializing TextProcessor...
+2025-07-27 00:00:53,597 - src.utils - INFO - Setting up NLTK resources...
+2025-07-27 00:00:53,622 - src.utils - INFO - Downloading NLTK dataset: averaged_perceptron_tagger
+2025-07-27 00:00:53,634 - src.utils - INFO - Downloading NLTK dataset: wordnet
+2025-07-27 00:00:53,641 - src.utils - INFO - Downloading NLTK dataset: vader_lexicon
+2025-07-27 00:00:53,641 - src.utils - INFO - NLTK setup completed successfully
+2025-07-27 00:00:54,044 - src.utils - INFO - spaCy English model loaded successfully
+2025-07-27 00:00:54,044 - src.utils - INFO - TextProcessor initialized successfully
+2025-07-27 00:00:54,044 - src.utils - INFO - Using CPU for processing
+2025-07-27 00:00:54,044 - src.utils - INFO - Loading model: facebook/bart-large-cnn
+2025-07-27 00:00:59,021 - src.utils - INFO - Model facebook/bart-large-cnn loaded successfully in 4.98s
+2025-07-27 00:00:59,021 - src.utils - INFO - Default model loaded: facebook/bart-large-cnn
+2025-07-27 00:00:59,021 - src.utils - INFO - DocumentSummarizer initialized successfully on cpu
+2025-07-27 00:00:59,021 - src.utils - INFO - Loading document: tmp12sj2liy.txt (96.0 B)
+2025-07-27 00:00:59,048 - src.utils - INFO - Successfully extracted 96 characters from tmp12sj2liy.txt
+2025-07-27 00:00:59,048 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,053 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:59,053 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,053 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,070 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:59,070 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,080 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,084 - src.utils - INFO - Loading document: tmpdmlif70s.txt (0 B)
+2025-07-27 00:00:59,086 - src.utils - WARNING - Very little text extracted from tmpdmlif70s.txt
+2025-07-27 00:00:59,086 - src.utils - INFO - Successfully extracted 0 characters from tmpdmlif70s.txt
+2025-07-27 00:00:59,091 - src.utils - INFO - Loading document: tmpdt0yterf.txt (92.0 B)
+2025-07-27 00:00:59,106 - src.utils - INFO - Successfully extracted 92 characters from tmpdt0yterf.txt
+2025-07-27 00:00:59,106 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,118 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:59,118 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,118 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,130 - src.utils - INFO - Text preparation complete. Readiness score: 0.69
+2025-07-27 00:00:59,130 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,135 - src.utils - INFO - Document summarization completed in 0.02s
+2025-07-27 00:00:59,143 - src.utils - INFO - Loading document: tmpi3t94z9r.txt (35.0 B)
+2025-07-27 00:00:59,160 - src.utils - INFO - Successfully extracted 35 characters from tmpi3t94z9r.txt
+2025-07-27 00:00:59,163 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,175 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-27 00:00:59,178 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,178 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,192 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-27 00:00:59,193 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,208 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,213 - src.utils - INFO - Loading document: tmpo5_ku_l7.txt (83.0 B)
+2025-07-27 00:00:59,230 - src.utils - INFO - Successfully extracted 83 characters from tmpo5_ku_l7.txt
+2025-07-27 00:00:59,230 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,264 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-27 00:00:59,264 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,264 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,287 - src.utils - INFO - Text preparation complete. Readiness score: 0.59
+2025-07-27 00:00:59,287 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,319 - src.utils - INFO - Document summarization completed in 0.05s
+2025-07-27 00:00:59,320 - src.utils - INFO - Loading document: tmpifhj8sjl.txt (386.0 B)
+2025-07-27 00:00:59,342 - src.utils - INFO - Successfully extracted 381 characters from tmpifhj8sjl.txt
+2025-07-27 00:00:59,342 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,369 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,369 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,369 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,393 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,393 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,409 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-27 00:00:59,409 - src.utils - INFO - Loading document: tmpyf31ydnu.txt (386.0 B)
+2025-07-27 00:00:59,418 - src.utils - INFO - Successfully extracted 381 characters from tmpyf31ydnu.txt
+2025-07-27 00:00:59,420 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,434 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,434 - src.utils - INFO - Starting document summarization with 2 methods
+2025-07-27 00:00:59,434 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,453 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,453 - src.utils - INFO - Generating summaries using methods: textrank, lsa
+2025-07-27 00:00:59,496 - src.utils - INFO - Document summarization completed in 0.06s
+2025-07-27 00:00:59,501 - src.utils - INFO - Loading document: tmpffha6a_l.txt (386.0 B)
+2025-07-27 00:00:59,501 - src.utils - INFO - Successfully extracted 381 characters from tmpffha6a_l.txt
+2025-07-27 00:00:59,501 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,519 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,519 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,519 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,543 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,543 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,559 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-27 00:00:59,563 - src.utils - INFO - Loading document: tmpkq_i2ffz.txt (307.0 B)
+2025-07-27 00:00:59,582 - src.utils - INFO - Successfully extracted 303 characters from tmpkq_i2ffz.txt
+2025-07-27 00:00:59,582 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,596 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,596 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,596 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,614 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,614 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,630 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,633 - src.utils - INFO - Loading document: tmpbgk4sbmy.txt (307.0 B)
+2025-07-27 00:00:59,653 - src.utils - INFO - Successfully extracted 303 characters from tmpbgk4sbmy.txt
+2025-07-27 00:00:59,653 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,675 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,677 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,678 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,685 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,685 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,703 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,713 - src.utils - INFO - Loading document: tmpepdqhjn5.txt (307.0 B)
+2025-07-27 00:00:59,730 - src.utils - INFO - Successfully extracted 303 characters from tmpepdqhjn5.txt
+2025-07-27 00:00:59,730 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,747 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,747 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,747 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,763 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,763 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,780 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,784 - src.utils - INFO - Loading document: tmp4f2mjqch.txt (307.0 B)
+2025-07-27 00:00:59,797 - src.utils - INFO - Successfully extracted 303 characters from tmp4f2mjqch.txt
+2025-07-27 00:00:59,797 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,815 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,815 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,815 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,830 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,830 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,846 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,853 - src.utils - INFO - Loading document: tmp3oeje0fd.txt (307.0 B)
+2025-07-27 00:00:59,870 - src.utils - INFO - Successfully extracted 303 characters from tmp3oeje0fd.txt
+2025-07-27 00:00:59,870 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,886 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,886 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,886 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,902 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,902 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:00:59,920 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:00:59,920 - src.utils - INFO - Loading document: tmpchpg6x8k.txt (307.0 B)
+2025-07-27 00:00:59,963 - src.utils - INFO - Successfully extracted 303 characters from tmpchpg6x8k.txt
+2025-07-27 00:00:59,963 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:00:59,985 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:00:59,985 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:00:59,985 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,002 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,002 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,020 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-27 00:01:00,027 - src.utils - INFO - Loading document: tmphb81z1wu.txt (307.0 B)
+2025-07-27 00:01:00,046 - src.utils - INFO - Successfully extracted 303 characters from tmphb81z1wu.txt
+2025-07-27 00:01:00,046 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,077 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,077 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,077 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,090 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,093 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,107 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,110 - src.utils - INFO - Loading document: tmpxxyf_z3x.txt (307.0 B)
+2025-07-27 00:01:00,136 - src.utils - INFO - Successfully extracted 303 characters from tmpxxyf_z3x.txt
+2025-07-27 00:01:00,136 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,161 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,163 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,163 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,177 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,179 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,186 - src.utils - INFO - Document summarization completed in 0.02s
+2025-07-27 00:01:00,196 - src.utils - INFO - Loading document: tmpnfhqex14.txt (307.0 B)
+2025-07-27 00:01:00,223 - src.utils - INFO - Successfully extracted 303 characters from tmpnfhqex14.txt
+2025-07-27 00:01:00,225 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,237 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,243 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,244 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,246 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,246 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,269 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,276 - src.utils - INFO - Loading document: tmp3st93biz.txt (308.0 B)
+2025-07-27 00:01:00,296 - src.utils - INFO - Successfully extracted 304 characters from tmp3st93biz.txt
+2025-07-27 00:01:00,296 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,313 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,313 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,313 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,329 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,329 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,346 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,349 - src.utils - INFO - Loading document: tmpjjps4i_n.txt (308.0 B)
+2025-07-27 00:01:00,369 - src.utils - INFO - Successfully extracted 304 characters from tmpjjps4i_n.txt
+2025-07-27 00:01:00,369 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,385 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,385 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,385 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,402 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,402 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,419 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,421 - src.utils - INFO - Loading document: tmp6pv9gboz.txt (308.0 B)
+2025-07-27 00:01:00,435 - src.utils - INFO - Successfully extracted 304 characters from tmp6pv9gboz.txt
+2025-07-27 00:01:00,445 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,446 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,446 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,460 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,469 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,469 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,489 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,494 - src.utils - INFO - Loading document: tmpi_w8tq_c.txt (308.0 B)
+2025-07-27 00:01:00,517 - src.utils - INFO - Successfully extracted 304 characters from tmpi_w8tq_c.txt
+2025-07-27 00:01:00,517 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,534 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,534 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,534 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,546 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,546 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,572 - src.utils - INFO - Document summarization completed in 0.04s
+2025-07-27 00:01:00,572 - src.utils - INFO - Loading document: tmpqqf3nmtc.txt (308.0 B)
+2025-07-27 00:01:00,588 - src.utils - INFO - Successfully extracted 304 characters from tmpqqf3nmtc.txt
+2025-07-27 00:01:00,594 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,604 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,604 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,604 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,621 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,621 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,629 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,629 - src.utils - INFO - Loading document: tmp044uswdq.txt (308.0 B)
+2025-07-27 00:01:00,663 - src.utils - INFO - Successfully extracted 304 characters from tmp044uswdq.txt
+2025-07-27 00:01:00,663 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,679 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,679 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,679 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,696 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,696 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,712 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,718 - src.utils - INFO - Loading document: tmpdq7m886o.txt (308.0 B)
+2025-07-27 00:01:00,734 - src.utils - INFO - Successfully extracted 304 characters from tmpdq7m886o.txt
+2025-07-27 00:01:00,734 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,751 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,751 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,751 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,770 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,770 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,779 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,788 - src.utils - INFO - Loading document: tmpae7n_u9u.txt (308.0 B)
+2025-07-27 00:01:00,805 - src.utils - INFO - Successfully extracted 304 characters from tmpae7n_u9u.txt
+2025-07-27 00:01:00,805 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,822 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,824 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,824 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,836 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,836 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,853 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,853 - src.utils - INFO - Loading document: tmpjhdjg8l2.txt (308.0 B)
+2025-07-27 00:01:00,879 - src.utils - INFO - Successfully extracted 304 characters from tmpjhdjg8l2.txt
+2025-07-27 00:01:00,879 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,895 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,895 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,895 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,910 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,912 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,923 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,932 - src.utils - INFO - Loading document: tmpwq07kev_.txt (308.0 B)
+2025-07-27 00:01:00,941 - src.utils - INFO - Successfully extracted 304 characters from tmpwq07kev_.txt
+2025-07-27 00:01:00,941 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,964 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,965 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:00,965 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:00,979 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:00,979 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:00,996 - src.utils - INFO - Document summarization completed in 0.03s
+2025-07-27 00:01:00,996 - src.utils - INFO - Loading document: tmpqg4vppf4.txt (308.0 B)
+2025-07-27 00:01:01,012 - src.utils - INFO - Successfully extracted 304 characters from tmpqg4vppf4.txt
+2025-07-27 00:01:01,012 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:01,029 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:01,029 - src.utils - INFO - Starting document summarization with 1 methods
+2025-07-27 00:01:01,029 - src.utils - INFO - Preparing text for transformer summarization
+2025-07-27 00:01:01,046 - src.utils - INFO - Text preparation complete. Readiness score: 0.98
+2025-07-27 00:01:01,046 - src.utils - INFO - Generating summaries using methods: textrank
+2025-07-27 00:01:01,062 - src.utils - INFO - Document summarization completed in 0.03s

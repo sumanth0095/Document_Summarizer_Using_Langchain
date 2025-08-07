@@ -1,0 +1,10 @@
+
+This is a sample text document for testing the Document Loader.
+
+It contains multiple paragraphs with different types of content:
+- Lists and bullet points
+- Numbers and statistics: 123, 456, 789
+- Special characters: @#$%^&*()
+- Different sentence structures.
+
+This should be sufficient for testing text extraction capabilities.

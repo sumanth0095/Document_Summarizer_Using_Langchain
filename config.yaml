@@ -1,0 +1,170 @@
+# ===========================================
+# DOCUMENT SUMMARIZER - CONFIGURATION
+# ===========================================
+
+# Application Information
+app:
+  name: "Document Summarizer"
+  version: "1.0.0"
+  description: "AI-powered document loading and summarization tool"
+  author: "Your Name"
+  debug: true
+
+# Supported File Formats
+file_support:
+  max_file_size: 10485760 # 10MB in bytes
+  supported_extensions:
+    - ".pdf"
+    - ".docx"
+    - ".txt"
+    - ".xlsx"
+    - ".pptx"
+    - ".html"
+    - ".md"
+
+  # File type descriptions for users
+  format_descriptions:
+    pdf: "Portable Document Format files"
+    docx: "Microsoft Word documents"
+    txt: "Plain text files"
+    xlsx: "Microsoft Excel spreadsheets"
+    pptx: "Microsoft PowerPoint presentations"
+    html: "Web pages and HTML documents"
+    md: "Markdown formatted text files"
+
+# AI Models Configuration
+models:
+  # Primary model for summarization
+  default_summarizer: "facebook/bart-large-cnn"
+
+  # Alternative models users can choose from
+  alternatives:
+    - name: "BART Large CNN"
+      model_id: "facebook/bart-large-cnn"
+      description: "Best for news and article summarization"
+      max_input_length: 1024
+
+    - name: "T5 Small"
+      model_id: "t5-small"
+      description: "Faster, lighter model for quick summaries"
+      max_input_length: 512
+
+    - name: "Pegasus XSUM"
+      model_id: "google/pegasus-xsum"
+      description: "Excellent for extreme summarization"
+      max_input_length: 1024
+
+# Text Processing Settings
+processing:
+  max_chunk_size: 1000
+  overlap_size: 100
+  min_text_length: 50
+  max_text_length: 50000
+
+  # Language processing
+  default_language: "english"
+  supported_languages:
+    - "english"
+    - "spanish"
+    - "french"
+    - "german"
+
+  # Text cleaning options
+  cleaning:
+    remove_extra_whitespace: true
+    normalize_unicode: true
+    remove_special_chars: false
+    fix_encoding: true
+
+# Summarization Methods
+summarization:
+  methods:
+    transformer:
+      enabled: true
+      priority: 1
+      description: "AI-powered neural summarization"
+
+    textrank:
+      enabled: true
+      priority: 2
+      description: "Graph-based extractive summarization"
+
+    lsa:
+      enabled: true
+      priority: 3
+      description: "Latent Semantic Analysis summarization"
+
+    gensim:
+      enabled: true
+      priority: 4
+      description: "Statistical text summarization"
+
+  # Default parameters for each method
+  default_params:
+    max_summary_length: 150
+    min_summary_length: 50
+    sentence_count: 3
+    word_count: 100
+
+# User Interface Settings
+ui:
+  theme: "light"
+  page_title: "Document Summarizer"
+  page_icon: "📄"
+  sidebar_expanded: true
+
+  # Interface elements
+  show_progress_bar: true
+  show_statistics: true
+  show_key_phrases: true
+  show_comparison_chart: true
+
+  # Color scheme
+  colors:
+    primary: "#1f77b4"
+    secondary: "#ff7f0e"
+    success: "#2ca02c"
+    warning: "#ff7f0e"
+    error: "#d62728"
+
+# Performance Settings
+performance:
+  enable_caching: true
+  cache_expiry: 3600 # 1 hour in seconds
+  max_concurrent_requests: 3
+  request_timeout: 300 # 5 minutes in seconds
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_rotation: true
+  max_file_size: "10MB"
+  backup_count: 5
+
+  # What to log
+  log_user_actions: true
+  log_processing_time: true
+  log_model_performance: true
+
+# Security Settings
+security:
+  max_upload_size: 10485760 # 10MB
+  allowed_mime_types:
+    - "application/pdf"
+    - "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    - "text/plain"
+    - "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    - "text/html"
+    - "text/markdown"
+
+  # File validation
+  validate_file_extensions: true
+  scan_for_malware: false # Set to true in production
+
+# Development Settings
+development:
+  auto_reload: true
+  show_debug_info: true
+  enable_profiling: false
+  mock_ai_responses: false

@@ -1,0 +1,32 @@
+
+DOCUMENT SUMMARIZER - FEATURE OVERVIEW
+=====================================
+
+Introduction
+------------
+The Document Summarizer is an advanced AI-powered tool designed to extract 
+and summarize content from various document formats.
+
+Supported Formats:
+• PDF documents (.pdf)
+• Microsoft Word (.docx)
+• Excel spreadsheets (.xlsx)
+• PowerPoint presentations (.pptx)
+• HTML web pages (.html)
+• Markdown files (.md)
+• Plain text (.txt)
+
+Key Features:
+1. Multi-format document loading
+2. Intelligent text extraction
+3. AI-powered summarization
+4. User-friendly web interface
+5. Comprehensive error handling
+
+Technical Details:
+- Built with Python and Streamlit
+- Uses transformer models for AI summarization
+- Supports files up to 10MB
+- Real-time processing and feedback
+
+For more information, visit our documentation.
